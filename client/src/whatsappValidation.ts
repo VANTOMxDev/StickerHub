@@ -34,7 +34,7 @@ export const COMPANION_PLAY_STORE_URL =
  *  (Phase 2.4). There is no Play listing yet, so the homepage block links
  *  here — never to the Play URL above. Version is the APK's own version. */
 export const COMPANION_APK_URL = "/downloads/stickerhub-v1.9.0.apk";
-export const COMPANION_APK_VERSION = "1.4.0";
+export const COMPANION_APK_VERSION = "1.9.0";
 
 /** Deterministic pack identifier for the companion app's ContentProvider:
  *  `stickerhub-<numeric id>` — stable across renames, unique per pack.
