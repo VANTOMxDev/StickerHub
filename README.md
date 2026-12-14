@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/vantom-404/StickerHub/main/client/public/favicon.svg" alt="StickerHub logo" width="104" height="104" />
+<img src="https://raw.githubusercontent.com/VANTOMxDev/StickerHub/main/client/public/favicon.svg" alt="StickerHub logo" width="104" height="104" />
 
 # StickerHub
 
@@ -18,12 +18,12 @@
 [![Supabase](https://img.shields.io/badge/Supabase-PostgreSQL-3FCF8E?style=for-the-badge&logo=supabase&logoColor=0D1117)](https://supabase.com/)
 [![Cloudflare](https://img.shields.io/badge/Cloudflare-Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://www.cloudflare.com/)
 
-[![GitHub stars](https://img.shields.io/github/stars/vantom-404/StickerHub?style=for-the-badge&logo=github&color=7C3AED&label=STARS)](https://github.com/vantom-404/StickerHub/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/vantom-404/StickerHub?style=for-the-badge&logo=github&color=06B6D4&label=FORKS)](https://github.com/vantom-404/StickerHub/network/members)
-[![GitHub issues](https://img.shields.io/github/issues/vantom-404/StickerHub?style=for-the-badge&logo=github&color=F59E0B&label=ISSUES)](https://github.com/vantom-404/StickerHub/issues)
-[![Last commit](https://img.shields.io/github/last-commit/vantom-404/StickerHub?style=for-the-badge&logo=git&color=10B981)](https://github.com/vantom-404/StickerHub/commits/main)
+[![GitHub stars](https://img.shields.io/github/stars/VANTOMxDev/StickerHub?style=for-the-badge&logo=github&color=7C3AED&label=STARS)](https://github.com/VANTOMxDev/StickerHub/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/VANTOMxDev/StickerHub?style=for-the-badge&logo=github&color=06B6D4&label=FORKS)](https://github.com/VANTOMxDev/StickerHub/network/members)
+[![GitHub issues](https://img.shields.io/github/issues/VANTOMxDev/StickerHub?style=for-the-badge&logo=github&color=F59E0B&label=ISSUES)](https://github.com/VANTOMxDev/StickerHub/issues)
+[![Last commit](https://img.shields.io/github/last-commit/VANTOMxDev/StickerHub?style=for-the-badge&logo=git&color=10B981)](https://github.com/VANTOMxDev/StickerHub/commits/main)
 
-[**🚀 Live Demo**](https://hub.stikora.workers.dev) · [**⌘ Repository**](https://github.com/vantom-404/StickerHub) · [**＋ Feature Request**](https://github.com/vantom-404/StickerHub/issues/new) · [**🐞 Report a Bug**](https://github.com/vantom-404/StickerHub/issues/new)
+[**🚀 Live Demo**](https://hub.stikora.workers.dev) · [**⌘ Repository**](https://github.com/VANTOMxDev/StickerHub) · [**＋ Feature Request**](https://github.com/VANTOMxDev/StickerHub/issues/new) · [**🐞 Report a Bug**](https://github.com/VANTOMxDev/StickerHub/issues/new)
 
 </div>
 
@@ -228,7 +228,7 @@ The exact enabled flows depend on the deployment configuration and provisioned s
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/vantom-404/StickerHub.git
+git clone https://github.com/VANTOMxDev/StickerHub.git
 cd StickerHub
 ```
 
@@ -427,7 +427,7 @@ The project describes itself as free to use and adapt for personal projects. Rev
 
 **Create something worth sharing.**
 
-[Live Demo](https://hub.stikora.workers.dev) · [GitHub Repository](https://github.com/vantom-404/StickerHub) · [Report an Issue](https://github.com/vantom-404/StickerHub/issues)
+[Live Demo](https://hub.stikora.workers.dev) · [GitHub Repository](https://github.com/VANTOMxDev/StickerHub) · [Report an Issue](https://github.com/VANTOMxDev/StickerHub/issues)
 
 <sub>Built with React, TypeScript, Supabase, and Cloudflare.</sub>
 
